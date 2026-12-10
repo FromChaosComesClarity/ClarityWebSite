@@ -52,6 +52,96 @@
   <section>
     <div class="label">01_latest</div>
 
+    <article class="post" id="notes">
+      <div class="post-date">9 December 2026 &middot; feature &middot; Clarity 1.30.0</div>
+      <h2>Notes about a game had nowhere to live. Now they sit on its cover, and search reads them</h2>
+      <div class="kicker">Nine hundred games and a memory like a sieve. That&rsquo;s the whole pitch.</div>
+
+      <figure class="post-figure">
+        <img src="assets/news/notes-hero.webp" alt="The notes pop-up for OpenMW, over Morrowind&rsquo;s own art, with where the game was left off and the mods in use" width="1600" height="517" loading="lazy" decoding="async">
+      </figure>
+
+      <p class="body">Nine hundred-odd games is a lot of games to remember things about. Open one you last played in March and there you are, staring at a save called Autosave 3 with no idea what you were doing, which mods were the ones that worked, or why you stopped. I wanted somewhere to write that down that wasn&rsquo;t a text file I&rsquo;d lose by Friday.</p>
+
+      <p class="body"><strong>Every cover now has a small page icon</strong> beside the install dot. Click it and your notes open in a pop-up over the game&rsquo;s own art. Write whatever you like: where you left off, the settings that hold 60, the mod that fixed the crash, the quest you swore you&rsquo;d come back for. It saves as you type, so there&rsquo;s no button to forget, and a game with notes keeps its icon lit, so you can see at a glance which ones you&rsquo;ve written about. Same pop-up from the gamepage.</p>
+
+      <p class="body">A note is only useful if you can find it again, so <strong>the library search reads them</strong>. Type Balmora and Morrowind turns up, its icon glowing to tell you the match was in your notes and not the title. Open it from there and it lands right on the word. With a library this size, that&rsquo;s the bit that makes notes worth writing.</p>
+
+      <p class="body">They live with the rest of your library, so the ZIP backup in the Control Panel takes them along too.</p>
+
+      <div class="btns">
+        <a class="btn" href="https://github.com/FromChaosComesClarity/Clarity/releases/latest">Get Clarity 1.30.0</a>
+      </div>
+    </article>
+
+    <article class="post" id="mangohud">
+      <div class="post-date">9 December 2026 &middot; feature &middot; Clarity 1.30.0</div>
+      <h2>MangoHud meant editing launch options game by game. Now it is one switch</h2>
+      <div class="kicker">Frame rate, frame times, CPU and GPU, over everything you play. Or only over the ones you pick.</div>
+
+      <figure class="post-figure">
+        <img src="assets/news/mangohud-hero.webp" alt="Missile Command: Recharged starting up with the MangoHud overlay in the corner showing GPU, CPU, 165 frames per second and the frame time graph" width="1600" height="517" loading="lazy" decoding="async">
+      </figure>
+
+      <p class="body">I like knowing what a game is doing to my GPU, and MangoHud is how you find out on Linux. Until now that meant typing it into Steam&rsquo;s launch options one game at a time, and for everything Clarity starts itself there was no way at all.</p>
+
+      <p class="body"><strong>Control Panel, Desktop, Performance Overlay.</strong> None, All Games or Per Game. Per Game puts a little gauge on every gamepage, so you switch it on for the one you&rsquo;re tuning and leave the rest alone.</p>
+
+      <p class="body">It reaches each game the way that game gets started, which is the fiddly bit. GOG, Epic, the source ports and anything you added yourself get it straight from Clarity, and a game that runs under gamescope gets gamescope&rsquo;s own overlay, which is the one that draws properly there. Steam starts its own games, so <strong>Clarity writes it into Steam&rsquo;s launch options for you</strong>. Steam has to be closed for that, because it rewrites its settings on the way out and would throw the change away, so the change waits for Steam to close, or you press Close Steam and Apply Now and it&rsquo;s done. Turn it off and exactly what Clarity added comes back out. If a game&rsquo;s launch options already mention MangoHud, they&rsquo;re yours and Clarity leaves them alone.</p>
+
+      <p class="body">Two honest gaps, and the settings card tells you about both. Older 32-bit games need MangoHud&rsquo;s 32-bit build as well (<code>lib32-mangohud</code> on Arch), or they simply run without it. And itch.io games are started by the itch app, which nothing can reach. Flatpak games need the MangoHud Flatpak extension, which the card also mentions when it&rsquo;s missing.</p>
+
+      <div class="btns">
+        <a class="btn" href="https://github.com/FromChaosComesClarity/Clarity/releases/latest">Get Clarity 1.30.0</a>
+      </div>
+    </article>
+
+    <article class="post" id="openmw">
+      <div class="post-date">9 December 2026 &middot; game fix &middot; Clarity 1.30.0</div>
+      <h2>OpenMW from GOG quit before it opened a window. Now it starts Morrowind</h2>
+      <div class="kicker">GOG gives you OpenMW alongside Morrowind. Pressing play did nothing at all.</div>
+
+      <figure class="post-figure">
+        <img src="assets/news/openmw-hero.webp" alt="The towers of Vivec in the mist, from OpenMW&rsquo;s artwork" width="1600" height="517" loading="lazy" decoding="async">
+      </figure>
+
+      <p class="body">OpenMW is the way to play Morrowind today, and GOG hands it to you with the game, a complete copy of Morrowind tucked inside. Add it to your library, let Clarity install it, press play&hellip; and nothing. No window, no error, nothing.</p>
+
+      <p class="body">OpenMW&rsquo;s own log knew exactly why: it had no game to load. The list of what to load, Morrowind, Tribunal and Bloodmoon, and where to find them lives in a small settings file GOG ships with it, and GOG&rsquo;s installer copies that file to where OpenMW looks. Clarity downloads through the same downloader every Linux launcher uses, which fetches the files and skips that step. So OpenMW woke up to an empty folder, shrugged, and quit.</p>
+
+      <p class="body"><strong>Clarity now puts that file where it belongs when you press play.</strong> Only what is missing, so once you have changed your settings they stay changed. Straight to the main menu, all three expansions loaded.</p>
+
+      <p class="body">GOG&rsquo;s Tamriel Rebuilt runs on OpenMW too and was never affected, because it keeps its settings inside its own folder.</p>
+
+      <div class="btns">
+        <a class="btn" href="https://github.com/FromChaosComesClarity/Clarity/releases/latest">Get Clarity 1.30.0</a>
+        <a class="btn ghost" href="fixes.html">All game fixes</a>
+      </div>
+    </article>
+
+    <article class="post" id="daggerfall-unity">
+      <div class="post-date">9 December 2026 &middot; new recipe &middot; Clarity 1.30.0</div>
+      <h2>Daggerfall Unity asked you to go and find the game yourself. Now it finds the copy you own</h2>
+      <div class="kicker">The whole of Daggerfall, rebuilt and native on Linux. Daggerfall itself is free on GOG.</div>
+
+      <figure class="post-figure">
+        <img src="assets/news/dfu-hero.webp" alt="A dark pine forest under a stormy evening sky, from The Elder Scrolls II: Daggerfall" width="1600" height="517" loading="lazy" decoding="async">
+      </figure>
+
+      <p class="body">Daggerfall Unity is a fucking marvel. All of 1996&rsquo;s Daggerfall rebuilt by Interkarma and a pile of volunteers, the bugs fixed, the controls modern, mods welcome, and a proper native Linux build. It needs the original game&rsquo;s files to run, and the original game is free on GOG.</p>
+
+      <p class="body">Start it on its own and the first thing it does is open a file browser at the very root of your disk and ask you to find a folder called arena2. Fine if you know what that is. Less fine if you don&rsquo;t.</p>
+
+      <p class="body"><strong>It&rsquo;s in Fan Games &amp; Source Ports now.</strong> Download the Linux build from the project&rsquo;s own GitHub releases, hand it over, and Clarity finds Daggerfall in your library, wires its files in and tells Daggerfall Unity where they are. Press play and it opens on its own start screen, ready to go. Install Daggerfall from GOG first, which costs nothing, and the rest takes care of itself.</p>
+
+      <p class="body">Worth knowing: GOG used to sell a packaged version of its own, the GOG Cut. They withdrew it in February 2025, and the project never stood behind it. This is the release the people who make it put out themselves.</p>
+
+      <div class="btns">
+        <a class="btn" href="https://github.com/FromChaosComesClarity/Clarity/releases/latest">Get Clarity 1.30.0</a>
+        <a class="btn ghost" href="https://github.com/Interkarma/daggerfall-unity/releases/latest">Daggerfall Unity on GitHub</a>
+      </div>
+    </article>
+
     <article class="post" id="pause-downloads">
       <div class="post-date">22 October 2026 &middot; feature &middot; Clarity 1.29.0</div>
       <h2>Downloads could only be cancelled. Now they pause and resume</h2>
