@@ -57,7 +57,20 @@
     <div class="label">01_named_faults</div>
 
     <div class="panel fix">
-      <h3>RC Cars (2002, GOG)<span class="badge-new">new</span></h3>
+      <h3>OpenMW (GOG)<span class="badge-new">new</span></h3>
+      <div class="sym">Pressing play opens nothing at all. No window, no error.</div>
+      <p class="body">GOG gives you OpenMW alongside Morrowind, with a complete copy of the game inside it, and ships the small settings file that tells OpenMW what to load: Morrowind, Tribunal and Bloodmoon, and where they are. GOG&rsquo;s installer copies that file into the folder OpenMW reads. Clarity downloads through the same downloader every Linux launcher uses, which fetches the files and skips that step, so OpenMW started with nothing to load and quit before a window existed.</p>
+      <p class="body"><strong>The file is put in place when you press play</strong>, only where it is missing, so settings you change afterwards stay changed. GOG&rsquo;s Tamriel Rebuilt keeps its settings in its own folder and was never affected.</p>
+    </div>
+
+    <div class="panel fix">
+      <h3>Daggerfall Unity<span class="badge-new">new</span></h3>
+      <div class="sym">Opens a file browser at the root of your disk and asks you to find a folder called arena2.</div>
+      <p class="body">Daggerfall Unity runs on the original game&rsquo;s files, and on a first start it has no idea where they are. Installed from Fan Games &amp; Source Ports, from the project&rsquo;s own Linux build, <strong>Clarity finds Daggerfall in your library</strong> (it is free on GOG), links its files in and tells Daggerfall Unity where they are, so it opens on its own start screen. A game folder you have already pointed it at yourself is left alone.</p>
+    </div>
+
+    <div class="panel fix">
+      <h3>RC Cars (2002, GOG)</h3>
       <div class="sym">A small black square in the top-left corner of the screen. Then the intro plays, and it never comes back.</div>
       <p class="body">Two faults on top of each other, which is why it looked so strange. GOG ships this one with three small helper files that only work as a set: one sizes the window to your screen, one scales the game up to fill it, one handles the controls. Clarity was handing the game two of the three, so the window opened the full width of the display while the game carried on drawing at its original size in the corner, with nothing told to stretch it. <strong>The third is now included</strong>, and the picture fills the screen properly, letterboxed to its own shape.</p>
       <p class="body">Underneath that was the real hang. The intro sequence that plays before the main menu does not finish here: the screen goes black and stays black, with no crash and no error to tell you anything is wrong. Left alone it sat there for five minutes without moving. <strong>The intro is now skipped</strong> and the menu comes up on its own. It is one line in the game&rsquo;s own settings file and every other line is left exactly as it was, so you can put the intro back whenever you like.</p>
