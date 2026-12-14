@@ -57,14 +57,27 @@
     <div class="label">01_named_faults</div>
 
     <div class="panel fix">
-      <h3>OpenMW (GOG)<span class="badge-new">new</span></h3>
+      <h3>The Way (GOG, Linux)<span class="badge-new">new</span></h3>
+      <div class="sym">Opens in a small window though it is set to fullscreen. The controller is scrambled: sticks swapped, buttons and triggers in the wrong places, no d-pad on a PlayStation pad, and the shoot trigger pauses.</div>
+      <p class="body">Two faults. The game asks for fullscreen with an old request that Hyprland does not act on, and is told it worked. <strong>It now runs in gamescope</strong> at the resolution chosen in its own settings, and windowed stays windowed.</p>
+      <p class="body">The controller problem is in the game: it expects an Xbox pad numbered the Windows way, pause is fixed to one button number, and the d-pad is only read in a form PlayStation pads do not use. <strong>Clarity hands it a virtual Xbox pad</strong> built from where each button physically sits on yours, so every pad comes out the same, and existing bindings are converted once, with the original settings file backed up. Only The Way sees the virtual pad.</p>
+    </div>
+
+    <div class="panel fix">
+      <h3>Inquisitor (GOG)<span class="badge-new">new</span></h3>
+      <div class="sym">The intro video plays, then the screen goes black and stays black.</div>
+      <p class="body">The game asks for an exclusive 1024&times;768 fullscreen, and under Proton that leaves a black window sitting over the game, which keeps running underneath. <strong>It now gets a 1024&times;768 screen of its own in gamescope</strong>, fitted to your display at its own 4:3 shape.</p>
+    </div>
+
+    <div class="panel fix">
+      <h3>OpenMW (GOG)</h3>
       <div class="sym">Pressing play opens nothing at all. No window, no error.</div>
       <p class="body">GOG gives you OpenMW alongside Morrowind, with a complete copy of the game inside it, and ships the small settings file that tells OpenMW what to load: Morrowind, Tribunal and Bloodmoon, and where they are. GOG&rsquo;s installer copies that file into the folder OpenMW reads. Clarity downloads through the same downloader every Linux launcher uses, which fetches the files and skips that step, so OpenMW started with nothing to load and quit before a window existed.</p>
       <p class="body"><strong>The file is put in place when you press play</strong>, only where it is missing, so settings you change afterwards stay changed. GOG&rsquo;s Tamriel Rebuilt keeps its settings in its own folder and was never affected.</p>
     </div>
 
     <div class="panel fix">
-      <h3>Daggerfall Unity<span class="badge-new">new</span></h3>
+      <h3>Daggerfall Unity</h3>
       <div class="sym">Opens a file browser at the root of your disk and asks you to find a folder called arena2.</div>
       <p class="body">Daggerfall Unity runs on the original game&rsquo;s files, and on a first start it has no idea where they are. Installed from Fan Games &amp; Source Ports, from the project&rsquo;s own Linux build, <strong>Clarity finds Daggerfall in your library</strong> (it is free on GOG), links its files in and tells Daggerfall Unity where they are, so it opens on its own start screen. A game folder you have already pointed it at yourself is left alone.</p>
     </div>
