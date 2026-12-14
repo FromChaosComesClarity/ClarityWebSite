@@ -52,6 +52,74 @@
   <section>
     <div class="label">01_latest</div>
 
+    <article class="post" id="steam-purchases">
+      <div class="post-date">13 December 2026 &middot; fix &middot; Clarity 1.31.1</div>
+      <h2>Games bought on Steam after you added them yourself offered Install. Now they play</h2>
+      <div class="kicker">Add a game you want, buy it later, and it turns up ready to play. That was always the idea.</div>
+
+      <figure class="post-figure">
+        <img src="assets/news/steam-merge-hero.webp" alt="Hollowbody&rsquo;s artwork: a woman with a lantern among pale grasping figures beside a wrecked car" width="1600" height="517" loading="lazy" decoding="async">
+      </figure>
+
+      <p class="body">I keep games I haven&rsquo;t bought yet in my library under Others, so the cover and the details are there waiting. Then I bought two of them on Steam, Hollowbody and ROUTINE, installed them, and Clarity looked straight at them and offered to install them. Uninstall, meanwhile, wanted to send me to Steam. Lovely.</p>
+
+      <p class="body">Here&rsquo;s what happened. When Clarity fetches covers and details for a game, it remembers the game&rsquo;s Steam number, so an Others entry already knows which Steam game it is long before you buy it. When the purchase came in, Clarity spotted that number and joined the two, which is right, but it filed Steam as a second way to launch a game that had no first one. A game with nothing in its first slot counts as not installed, hence the Install button, under a label that read &ldquo;Others, Steam&rdquo;.</p>
+
+      <p class="body"><strong>Now Steam simply becomes the way that game launches</strong>, and the Others label goes, because there&rsquo;s nothing hand-added left to justify it. If you had added something of your own, a local Linux build sitting beside the Steam copy, for instance, both stay and you pick which one to start.</p>
+
+      <p class="body">Games already caught by this are put right the first time 1.31.1 starts. In my library that was seven of them, Stardew Valley included. Nothing to do on your side.</p>
+
+      <div class="btns">
+        <a class="btn" href="https://github.com/FromChaosComesClarity/Clarity/releases/latest">Get Clarity 1.31.1</a>
+      </div>
+    </article>
+
+    <article class="post" id="the-way">
+      <div class="post-date">12 December 2026 &middot; game fix &middot; Clarity 1.31.0</div>
+      <h2>The Way opened in a small window with a scrambled controller. Now it runs fullscreen, and any pad works</h2>
+      <div class="kicker">A lovely puzzle platformer, native on Linux from GOG, and it fought back on both fronts.</div>
+
+      <figure class="post-figure">
+        <img src="assets/news/theway-hero.webp" alt="The Way&rsquo;s artwork: a man in an orange jumpsuit leaping from a ruined stone ledge, a glowing alien structure and a giant creature behind him" width="1600" height="517" loading="lazy" decoding="async">
+      </figure>
+
+      <p class="body">The Way ships a proper Linux build on GOG, which is great, and then does two annoying things with it.</p>
+
+      <p class="body"><strong>Fullscreen.</strong> Set it to fullscreen and it asks for fullscreen, gets told yes, at the right resolution and everything, and stays a small window. The request it uses is an old one that Hyprland doesn&rsquo;t act on. <strong>Clarity now runs it in gamescope</strong> at the resolution you chose in the game&rsquo;s own settings, which gives it a screen of its own to fill. Set it to windowed and you keep your window.</p>
+
+      <p class="body"><strong>Controllers.</strong> This was the fun one. The game expects an Xbox pad numbered the way Windows numbers it, and Linux numbers pads differently, so the sticks were swapped, the face buttons and triggers sat in the wrong places, and on a PlayStation pad there was no d-pad at all. Worse, pause was wired to the button that on a PS3 pad is R2, the same trigger that shoots. Two of those are baked into the game itself, so no amount of rebinding was ever going to get there.</p>
+
+      <p class="body">So <strong>Clarity hands the game the pad it expects.</strong> It builds a virtual Xbox pad from where each button physically sits on yours, so a PlayStation pad, an Xbox pad or anything else comes out the same: Start pauses, the triggers are triggers, and the d-pad is back. Only The Way sees it; the rest of your desktop doesn&rsquo;t change. Bindings you&rsquo;d already set are converted once to match, your choices kept, with the original settings file backed up beside it.</p>
+
+      <p class="body">It needs Python and a couple of standard Linux permissions to do that. Where one is missing the game starts exactly as before, and Clarity&rsquo;s launch log tells you which.</p>
+
+      <div class="btns">
+        <a class="btn" href="https://github.com/FromChaosComesClarity/Clarity/releases/latest">Get Clarity 1.31.1</a>
+        <a class="btn ghost" href="fixes.html">All game fixes</a>
+      </div>
+    </article>
+
+    <article class="post" id="inquisitor">
+      <div class="post-date">12 December 2026 &middot; game fix &middot; Clarity 1.31.0</div>
+      <h2>Inquisitor from GOG went black after its intro. Now it plays, fitted to your screen</h2>
+      <div class="kicker">A grim old-school RPG about hunting heretics. Getting past the intro shouldn&rsquo;t have been the hard part.</div>
+
+      <figure class="post-figure">
+        <img src="assets/news/inquisitor-hero.webp" alt="Inquisitor&rsquo;s artwork: a bald monk in a red cloak with a glowing cross and an open book" width="1600" height="517" loading="lazy" decoding="async">
+      </figure>
+
+      <p class="body">Press play, the intro video runs, and then black. No crash, no error, just black, for as long as you care to stare at it.</p>
+
+      <p class="body">Inquisitor wants an old-fashioned exclusive fullscreen at 1024&times;768. Under Proton that left a black fullscreen window sitting over the top of the game, which was carrying on perfectly happily underneath where nobody could see it. Switching it to windowed made it draw, but then its 4:3 picture got stretched across the whole of a wide screen, which is its own kind of horror.</p>
+
+      <p class="body"><strong>Clarity now gives it a 1024&times;768 screen of its own in gamescope</strong>, where it gets the fullscreen it asked for, and then fits that to your display at its own 4:3 shape, with bars at the sides. Straight to the main menu.</p>
+
+      <div class="btns">
+        <a class="btn" href="https://github.com/FromChaosComesClarity/Clarity/releases/latest">Get Clarity 1.31.1</a>
+        <a class="btn ghost" href="fixes.html">All game fixes</a>
+      </div>
+    </article>
+
     <article class="post" id="notes">
       <div class="post-date">9 December 2026 &middot; feature &middot; Clarity 1.30.0</div>
       <h2>Notes about a game had nowhere to live. Now they sit on its cover, and search reads them</h2>
