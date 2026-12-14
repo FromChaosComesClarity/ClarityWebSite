@@ -52,6 +52,34 @@
   <section>
     <div class="label">01_latest</div>
 
+    <article class="post" id="windows-folder-install">
+      <div class="post-date">14 December 2026 &middot; feature &middot; Clarity 1.32.0</div>
+      <h2>A Windows game already in a folder on your PC sent you to another app. Now Clarity installs it from the folder, in seconds</h2>
+      <div class="kicker">You have the game. It&rsquo;s right there on the drive. That should be enough.</div>
+
+      <figure class="post-figure">
+        <img src="assets/news/folder-install-hero.webp" alt="Plants vs. Zombies: Replanted artwork: Crazy Dave with a snow pea in a pot, peashooters firing at a crowd of zombies under a pink sky" width="1600" height="517" loading="lazy" decoding="async">
+      </figure>
+
+      <p class="body">Plenty of my Windows games don&rsquo;t live in any store launcher. They sit in folders: a DRM-free download I kept, a copy off an old drive, something I unpacked years ago and never deleted. Plants vs. Zombies: Replanted was one of them, already in my library with its cover and everything, so I pressed Install. Clarity asked me for a Linux launch command, and for a Windows game it pointed me at Installer, as a separate app. Installer has lived inside Clarity for a while now. So the button sent me off to find something that wasn&rsquo;t there. Brilliant.</p>
+
+      <p class="body"><strong>Now there&rsquo;s a Choose Game Folder button right in that prompt.</strong> Pick the folder the game lives in and Clarity looks through it for what starts the game. The game itself goes at the top of the list. Crash reporters and uninstallers are pushed down and marked, and the runtime installers that ship alongside are left out, so you aren&rsquo;t guessing which file is which. Pick it, press Install, and that&rsquo;s your part done.</p>
+
+      <figure class="post-figure">
+        <img src="assets/news/folder-install-modal.webp" alt="Clarity&rsquo;s Install Custom Game prompt, with a Linux launch command box above and a Windows Game section with a Choose Game Folder button below" width="820" height="640" loading="lazy" decoding="async">
+      </figure>
+
+      <p class="body">Clarity does the rest itself. It <strong>builds the game a Windows prefix of its own and runs it through Proton</strong>, the same way it runs the GOG and Epic games it installs. If the folder carries the Microsoft Visual C++ runtimes, as most Windows games do, it installs those into the prefix too, quietly, no wizard. A progress window tells you what it&rsquo;s doing and ends on Ready to Play. Replanted took about nine seconds, and went straight to its title screen.</p>
+
+      <p class="body"><strong>Nothing is copied or moved.</strong> The game plays from the folder where it already is, so a big game doesn&rsquo;t take up its space twice. Uninstall removes only the prefix Clarity made. Your folder stays exactly where it was, and the game stays in your library as not installed, cover, notes and playtime included, ready to be pointed at the folder again.</p>
+
+      <p class="body">It works the same for a game you haven&rsquo;t added yet. Add Game has the same button, and it asks you for the name as well.</p>
+
+      <div class="btns">
+        <a class="btn" href="https://github.com/FromChaosComesClarity/Clarity/releases/latest">Get Clarity 1.32.0</a>
+      </div>
+    </article>
+
     <article class="post" id="steam-purchases">
       <div class="post-date">13 December 2026 &middot; fix &middot; Clarity 1.31.1</div>
       <h2>Games bought on Steam after you added them yourself offered Install. Now they play</h2>
