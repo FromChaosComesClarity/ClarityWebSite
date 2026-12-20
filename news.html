@@ -52,6 +52,36 @@
   <section>
     <div class="label">01_latest</div>
 
+    <article class="post" id="nobara-support">
+      <div class="post-date">20 December 2026 &middot; feature &middot; Clarity 1.33.0</div>
+      <h2>Clarity now officially supports Nobara, as well as Omarchy</h2>
+      <div class="kicker">It was born on Nobara. Now it&rsquo;s back, and it brought everything it learned on Omarchy.</div>
+
+      <figure class="post-figure">
+        <img src="assets/news/nobara-hero.webp" alt="SIGNALIS artwork: a pale face in shadow with red eyes, against a red background" width="1600" height="517" loading="lazy" decoding="async">
+      </figure>
+
+      <p class="body">Clarity started life on Nobara. Then in August I wiped that desktop for Omarchy, and for four months everything good got built for Omarchy: the list of gaming tools you&rsquo;re missing, the button that installs them, the tuning report, the theme that matches your desktop. Now I have an old PC running Nobara again (Intel HD 4600 graphics, KDE Plasma, I&rsquo;m old and so is it), and I opened Clarity on it and all of that simply wasn&rsquo;t there. It had been built to show up on Omarchy and nowhere else.</p>
+
+      <p class="body"><strong>Now the Gaming Setup card shows up on any Linux desktop.</strong> It&rsquo;s in Control Panel, under Desktop. It lists the tools Clarity uses, umu-launcher, DOSBox, Wine, gamescope, MangoHud, GameMode, winetricks, protontricks, Steam and the 32-bit graphics drivers, tells you which ones you have, and installs the rest in a terminal you can watch: <code>dnf</code> on Nobara and Fedora, <code>pacman</code> on Arch, Omarchy&rsquo;s own installers on Omarchy. You type your own password. Clarity never runs sudo for you, and it never will.</p>
+
+      <p class="body">Then the old graphics chip taught me something. Proton turns Direct3D into Vulkan, and current Proton needs Vulkan 1.3. The HD 4600 offers 1.2. So Star Racer, SIGNALIS, Wizordum, New Star GP and Old School Rally all showed their splash screen and quit, from Steam and from Clarity alike, with no reason given. <strong>Now Clarity knows what your graphics chip can do, reads the log those games leave behind, names them, and offers to switch them to OpenGL.</strong> For Steam games that means writing <code>PROTON_USE_WINED3D=1</code> into their launch options, while Steam is closed or by restarting Steam if you say so, and it shares the line properly with the MangoHud overlay. All five games run now. Slower than they would with Vulkan, I won&rsquo;t pretend otherwise, but an old GPU can run them, and running beats crashing every time.</p>
+
+      <figure class="post-figure">
+        <img src="assets/news/nobara-gamescope.webp" alt="Clarity&rsquo;s Running Without gamescope dialog for The Way, explaining the picture may be small, windowed or black, with an Install gamescope button" width="526" height="292" loading="lazy" decoding="async">
+      </figure>
+
+      <p class="body"><strong>A missing gamescope gets said out loud now, too.</strong> A few recipes, like Inquisitor, The Way and Road Rash, run their game inside gamescope. Without it they used to start small, windowed or black, and nobody told you why. Now the launch log says so, Clarity tells you once per game with an Install button, and the Recipes page marks the recipe.</p>
+
+      <p class="body">On KDE Plasma, <strong>Clarity wears your colour scheme</strong>, accent included, and follows along the moment you change it in System Settings, the same way it wears your theme on Omarchy. The tuning report and the switch to the performance power profile while you play now work outside Omarchy as well.</p>
+
+      <p class="body">So that&rsquo;s two desktops it&rsquo;s built and tested on, Omarchy and Nobara, and those are the two I&rsquo;m calling officially supported. It runs on most other recent Linux systems too, and on any Fedora or Arch based one the card can install the missing tools for you. If you&rsquo;re on something else and it misbehaves, tell me. That&rsquo;s how Nobara got here.</p>
+
+      <div class="btns">
+        <a class="btn" href="https://github.com/FromChaosComesClarity/Clarity/releases/latest">Get Clarity 1.33.0</a>
+      </div>
+    </article>
+
     <article class="post" id="windows-folder-install">
       <div class="post-date">14 December 2026 &middot; feature &middot; Clarity 1.32.0</div>
       <h2>A Windows game already in a folder on your PC sent you to another app. Now Clarity installs it from the folder, in seconds</h2>
