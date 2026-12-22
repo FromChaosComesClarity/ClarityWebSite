@@ -52,6 +52,30 @@
   <section>
     <div class="label">01_latest</div>
 
+    <article class="post" id="older-gpus">
+      <div class="post-date">22 December 2026 &middot; fix &middot; Clarity 1.33.1</div>
+      <h2>On an older graphics chip, Fallout stopped right after its launcher. Now it plays</h2>
+      <div class="kicker">The Nobara machine is old. I kept playing my library on it until it stopped finding new ways to break.</div>
+
+      <figure class="post-figure">
+        <img src="assets/news/oldgpu-hero.webp" alt="Fallout artwork: two Vault dwellers in blue jumpsuits, armed, running through a ruined city under an orange sky" width="1600" height="517" loading="lazy" decoding="async">
+      </figure>
+
+      <p class="body">Two days ago I said Clarity officially supports Nobara now. Then I sat down at that old PC (Intel HD 4600, a graphics chip from 2013, which in computer years makes it older than me, and that&rsquo;s saying something) and went through my library game by game. Fallout was first. I pressed Play, the little &ldquo;Play / Setup&rdquo; launcher came up, I clicked Play on that, and&hellip; nothing. Gone.</p>
+
+      <p class="body">Here&rsquo;s the thing. Proton turns a Windows game&rsquo;s Direct3D into Vulkan, and current Proton wants Vulkan 1.3. This chip stops at 1.2. In 1.33.0 Clarity learned to spot that for Direct3D 11 and 12 games and offer OpenGL instead, one game at a time. Fallout&rsquo;s high-resolution patch uses Direct3D 7, which newer Protons also send through Vulkan, so it hit the same wall from a different door. On a chip like this every one of those doors is locked. <strong>So now, on a graphics chip below Vulkan 1.3, Clarity runs Windows games through OpenGL from the start.</strong> No crash first, no dialog, it just plays. The Interplay intro came up fullscreen and I may have made a noise. A game where you&rsquo;ve set it yourself keeps your setting, and on a newer chip nothing changes at all.</p>
+
+      <p class="body">Steam games are a bit different, because Steam starts them, not Clarity. On such a chip the Gaming Setup card now has a button, <strong>Use OpenGL for my Windows Steam games</strong>, that puts it into the launch options of every installed Steam game that runs through Proton, in one go. Clarity writes those only while Steam is closed, it leaves alone any game where you already set it yourself, and it skips Steam&rsquo;s own Proton builds and runtimes.</p>
+
+      <p class="body">Then the rest of the library had its say. <strong>Forsaken Remastered</strong>, a native Linux game, quit before it opened a window. Steam runs native games inside an old runtime whose graphics setup couldn&rsquo;t find what it wanted on this machine. Clarity now reads that complaint in Steam&rsquo;s own log, names the game, and offers the switch that fixes it. The intro plays. <strong>Fallout 3</strong>&rsquo;s launcher claimed the game wasn&rsquo;t installed, because GOG&rsquo;s installer normally writes a registry entry that Clarity never wrote. Now Clarity writes those entries for every GOG game that has them, still without ever running GOG&rsquo;s install script. Then Fallout 3 quit before its intro, because it doesn&rsquo;t like being told it&rsquo;s on Intel graphics, so on Intel machines it&rsquo;s now told something else. The Bethesda logo came up. And <strong>OpenMW</strong>, which GOG ships with graphics settings for a much bigger machine, froze in the very first cell. On a chip like this Clarity now turns the heavy stuff down the first time it sets the game up, and the prison ship holds steady.</p>
+
+      <p class="body">OpenGL is slower than Vulkan, I won&rsquo;t pretend otherwise. But slower and playing beats a clean exit to the desktop every single time, and on old hardware that&rsquo;s the whole game.</p>
+
+      <div class="btns">
+        <a class="btn" href="https://github.com/FromChaosComesClarity/Clarity/releases/latest">Get Clarity 1.33.1</a>
+      </div>
+    </article>
+
     <article class="post" id="nobara-support">
       <div class="post-date">20 December 2026 &middot; feature &middot; Clarity 1.33.0</div>
       <h2>Clarity now officially supports Nobara, as well as Omarchy</h2>
