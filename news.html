@@ -52,6 +52,34 @@
   <section>
     <div class="label">01_latest</div>
 
+    <article class="post" id="diablo-devilutionx">
+      <div class="post-date">22 December 2026 &middot; feature &middot; Clarity 1.34.0</div>
+      <h2>Diablo + Hellfire asked for a CD in an empty box. Now it plays, and DevilutionX runs on the copy you own</h2>
+      <div class="kicker">Stay awhile and listen. Then actually get to play.</div>
+
+      <figure class="post-figure">
+        <img src="assets/news/diablo-hero.webp" alt="Diablo artwork: the Lord of Terror&rsquo;s horned, snarling face lit in red and orange" width="1600" height="517" loading="lazy" decoding="async">
+      </figure>
+
+      <p class="body">Diablo + Hellfire from GOG wouldn&rsquo;t open, on this machine or on the old Intel one. And because Diablo never makes anything easy, it failed in three different ways depending on where you looked. Under Omarchy the launcher came up stretched over the whole screen with its background tiled, the menu shrunk to a thumbnail in one corner, so it looked like nothing had opened at all. Started directly, the game showed a little empty box with an OK button and no words in it. And once that was out of the way, a black screen with one white rectangle in the corner. Fun.</p>
+
+      <p class="body">The empty box was Diablo asking for its CD. The game finds its own files through two registry entries that GOG&rsquo;s installer writes, and Clarity reads GOG&rsquo;s install scripts to write them itself, except GOG spells them in a short form Clarity didn&rsquo;t understand. <strong>Now Clarity reads every way GOG writes those entries</strong>, and that turned out to matter for ten more of my GOG games too, Wolfenstein 3D, Daggerfall and Albion among them. The white rectangle was GOG&rsquo;s own DirectDraw wrapper, which simply doesn&rsquo;t work under Wine, so <strong>for Diablo Clarity now uses Wine&rsquo;s own</strong>. The Blizzard North logo came up and I said &ldquo;finally&rdquo; out loud to nobody.</p>
+
+      <figure class="post-figure">
+        <img src="assets/news/diablo-launcher.webp" alt="GOG&rsquo;s Diablo launcher at its own size, with Diablo, Diablo Classic, Hellfire, Video Settings and Exit" width="665" height="447" loading="lazy" decoding="async">
+      </figure>
+
+      <p class="body">Play opens GOG&rsquo;s launcher, the way GOG meant it, and on Omarchy <strong>a game&rsquo;s launcher or setup window now floats at its own size</strong> instead of being stretched over the screen. Pick Diablo or Hellfire and off you go.</p>
+
+      <p class="body">And then, because I own the game and the files are sitting right there: <strong>DevilutionX is in Fan Games &amp; Source Ports</strong>, under its own Diablo section. It&rsquo;s Diablo and Hellfire rebuilt on a modern engine, any resolution, controllers, the old bugs fixed, native on Linux. Download its Linux AppImage, hand it to Clarity, and it unpacks the thing and links in Diablo&rsquo;s data and Hellfire&rsquo;s from the copy in your library. Nothing gets copied, and your GOG install stays exactly as it was.</p>
+
+      <p class="body">One more thing in this release, and it&rsquo;s the one I&rsquo;ll use most. <strong>Any game goes on your desktop in one click.</strong> The desktop button on a game&rsquo;s page puts it on the desktop and in the app menu at once, and the same click takes it off again. Right-click a cover for the same thing, or press Ctrl+D on a game in the Ctrl+K search. It works on KDE Plasma, which is what the Nobara machine runs, and on GNOME and anything else that reads desktop shortcuts.</p>
+
+      <div class="btns">
+        <a class="btn" href="https://github.com/FromChaosComesClarity/Clarity/releases/latest">Get Clarity 1.34.0</a>
+      </div>
+    </article>
+
     <article class="post" id="older-gpus">
       <div class="post-date">22 December 2026 &middot; fix &middot; Clarity 1.33.1</div>
       <h2>On an older graphics chip, Fallout stopped right after its launcher. Now it plays</h2>
