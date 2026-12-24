@@ -57,6 +57,13 @@
     <div class="label">01_named_faults</div>
 
     <div class="panel fix">
+      <h3>Omikron: The Nomad Soul (GOG)<span class="badge-new">new</span></h3>
+      <div class="sym">It starts, the Eidos logo is about to play, and the game closes.</div>
+      <p class="body">GOG&rsquo;s <code>patch.dll</code> plays the films into a buffer that only fits 24-bit RGB, but accepts any format it is offered. Wine offers another one first, and the video runs past the end of the buffer. <strong>Clarity makes that file refuse what it cannot hold</strong>, so Wine moves on to the format that fits, and all three films play.</p>
+      <p class="body">It changes 35 bytes, only in the exact file GOG ships, and keeps the original beside it as <code>patch.dll.original</code>. The graphics settings file GOG&rsquo;s own installer writes is put in place too.</p>
+    </div>
+
+    <div class="panel fix">
       <h3>The Way (GOG, Linux)<span class="badge-new">new</span></h3>
       <div class="sym">Opens in a small window though it is set to fullscreen. The controller is scrambled: sticks swapped, buttons and triggers in the wrong places, no d-pad on a PlayStation pad, and the shoot trigger pauses.</div>
       <p class="body">Two faults. The game asks for fullscreen with an old request that Hyprland does not act on, and is told it worked. <strong>It now runs in gamescope</strong> at the resolution chosen in its own settings, and windowed stays windowed.</p>
